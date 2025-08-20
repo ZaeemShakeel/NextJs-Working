@@ -1,5 +1,4 @@
 "use client";
-
 import { useEffect, useState } from "react";
 
 export default function ClientProducts() {
@@ -40,7 +39,7 @@ export default function ClientProducts() {
               <img
                 className="w-full hidden dark:block"
                 src={getData?.image}
-                alt=""
+                alt="bag"
               />
             </div>
 

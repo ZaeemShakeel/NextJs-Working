@@ -13,7 +13,7 @@ export default function Navigation() {
             <Link href="/">Home</Link>
           </li>
           <li>
-            <Link href="/clientproducts">Client Products</Link>
+            <Link href="/clientpage">Client Products</Link>
           </li>
           <li>
             <Link href="/serverproducts">Server Products</Link>

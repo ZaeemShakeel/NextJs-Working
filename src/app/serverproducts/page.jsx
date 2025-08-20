@@ -1,3 +1,10 @@
+export const metadata = {
+  title: "Server",
+  description: "This is e-commerce app Server page",
+  authors: [{ name: "Zaeem Shakeel", url: "http://zaeemshakeel.netlify.app/" }],
+  keyword: ["Nextjs", "Reactjs", "fullstack", "Server page"],
+};
+
 const serverproducts = async () => {
   const res = await fetch("https://fakestoreapi.com/products/1");
   const data = await res.json();
