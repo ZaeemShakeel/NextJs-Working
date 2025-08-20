@@ -1,5 +1,5 @@
 import Navigation from "@/components/Navigation";
-import "./globals.css";
+import "../../app/globals.css";
 import { Icons } from "react-toastify";
 
 export const metadata = {

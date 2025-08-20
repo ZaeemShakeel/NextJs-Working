@@ -5,7 +5,7 @@ export const metadata = {
   keyword: ["Nextjs", "Reactjs", "fullstack", "Server page"],
 };
 
-const serverproducts = async () => {
+const ServerProducts = async () => {
   const res = await fetch("https://fakestoreapi.com/products/1");
   const data = await res.json();
 
@@ -90,4 +90,4 @@ const serverproducts = async () => {
   );
 };
 
-export default serverproducts;
+export default ServerProducts;
